@@ -14,8 +14,6 @@
   <img src="https://img.shields.io/badge/Modes-4-0EA5E9?style=flat-square" alt="4 Modes" />
 </p>
 
-# StateLOCK Protocol
-
 A state-lock protocol and zero-dependency Python 3 verifier that keeps AI coding agents predictable, drift-free, and free of duplicate code across long or multi-session development workflows.
 
 ## Why StateLOCK?
@@ -28,15 +26,19 @@ Long AI coding sessions suffer from **context rot**: agents forget finalized dec
 
 ```text
 StateLOCK-protocol/
-├── SKILL.md                     # 4-mode agent protocol & hard boundaries
+├── assets/
+│   └── banner.jpeg              # Repository banner image
 ├── references/
-│   ├── protocol-rules.md        # Reuse-first ladder, conflict rules, state machine
-│   └── failure-modes.md         # 10 recurring AI regression patterns & fixes
+│   ├── failure-modes.md         # 10 recurring AI regression patterns & fixes
+│   └── protocol-rules.md        # Reuse-first ladder, conflict rules, state machine
+├── scripts/
+│   └── statelock_guard.py       # Zero-dependency Python 3 CLI verifier
 ├── templates/
-│   ├── STATE.md                 # Compact 8-section project state ledger
-│   └── pre-edit-gate.md         # Pre-edit audit & blast-radius checklist
-└── scripts/
-    └── statelock_guard.py       # Zero-dependency Python 3 CLI verifier
+│   ├── pre-edit-gate.md         # Pre-edit audit & blast-radius checklist
+│   └── STATE.md                 # Compact 8-section project state ledger
+├── .gitignore                   # Ignores __pycache__/ and .statelock/
+├── README.md                    # Documentation & CLI reference
+└── SKILL.md                     # 4-mode agent protocol & hard boundaries
 ```
 
 ## The 4 Modes
