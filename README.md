@@ -1,3 +1,19 @@
+<p align="center">
+  <img src="./assets/banner.jpeg" alt="StateLOCK Protocol Banner" width="100%" />
+</p>
+
+<h1 align="center">StateLOCK Protocol</h1>
+
+<p align="center">
+  <strong>AI Coding Agent Context &amp; State-Locking Guard</strong>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3.8%2B-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python 3.8+" />
+  <img src="https://img.shields.io/badge/Dependencies-Zero-00C853?style=flat-square" alt="Zero Dependencies" />
+  <img src="https://img.shields.io/badge/Modes-4-0EA5E9?style=flat-square" alt="4 Modes" />
+</p>
+
 # StateLOCK Protocol
 
 A state-lock protocol and zero-dependency Python 3 verifier that keeps AI coding agents predictable, drift-free, and free of duplicate code across long or multi-session development workflows.
